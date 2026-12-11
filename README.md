@@ -1,8 +1,8 @@
 # Hi, I’m Piyush
 
-**Data Engineer Trainee**
+**Data Engineer**
 
-I’m building on my analytics experience by learning how to turn raw data into reliable datasets for reporting and analysis. I’m currently developing my skills in SQL, Python, and Databricks, with a focus on data transformation, data quality, and repeatable pipelines.
+I bring an analytics background to data engineering. My focus is on using SQL, Python, and Databricks to build repeatable pipelines and turn raw data into reliable datasets for reporting and analysis.
 
 ## Featured projects
 
