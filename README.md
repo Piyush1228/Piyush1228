@@ -1,8 +1,26 @@
-# Piyush | Data Engineer
+# Piyush Kumar | Data Engineer
 
-I focus on building data pipelines that turn source data into reliable datasets for reporting and analysis. My toolkit includes SQL, Python, Databricks, and Azure Data Factory.
+**Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
 
-## Featured project · Databricks
+I build data pipelines and models that make source data usable for analytics and reporting. My hands-on work spans ingestion and orchestration in Azure Data Factory, notebook development in Databricks, and publishing semantic models and reports in Microsoft Fabric.
+
+## What I’ve built
+
+- **Data pipelines and notebooks** — Built multiple dynamic pipelines in Azure Data Factory and developed notebooks in Databricks.
+- **Data models** — Designed models across multiple data projects, with experience in Power BI semantic modeling.
+- **Reporting and publishing** — Built **more than 10 Power BI reports** and used Microsoft Fabric to publish reports and semantic models.
+
+## Technical skills
+
+| Area | Skills and tools |
+| --- | --- |
+| Data engineering | Azure Data Factory, dynamic pipelines, Databricks notebooks |
+| Programming and modeling | Advanced SQL, Python, data modeling, semantic models |
+| Cloud and analytics | Azure fundamentals, Microsoft Fabric, Fabric apps, Power BI, Power BI Service |
+
+## Selected public projects
+
+### Databricks project
 
 **Metadata-driven ingestion with Azure Data Factory**
 
@@ -16,7 +34,7 @@ The repository contains the orchestration layer for the project. A master pipeli
 | [Source routing](https://github.com/Piyush1228/databricks_project/blob/main/pipeline/PL_Process_Metadata.json) | Dispatches work to the SQL Server, Azure SQL, or REST pipeline. |
 | [REST ingestion](https://github.com/Piyush1228/databricks_project/blob/main/pipeline/PL_Generic_REST.json) | Writes Parquet to the data lake and records success or failure. |
 
-## India Tech Talent Intelligence Platform 2026
+### India Tech Talent Intelligence Platform 2026
 
 **Job-market analytics and Power BI reporting**
 
