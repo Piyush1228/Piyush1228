@@ -2,6 +2,8 @@
 
 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
 
+**Connect** · [LinkedIn](https://linkedin.com/in/piyyush-kumar) · [Email](mailto:piyushkumar9526311@gmail.com)
+
 I build data pipelines and models that make source data usable for analytics and reporting. My hands-on work spans ingestion and orchestration in Azure Data Factory, notebook development in Databricks, and publishing semantic models and reports in Microsoft Fabric.
 
 ## What I’ve built
